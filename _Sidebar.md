@@ -1,2 +1,8 @@
+# Main Places
+
 * [Home](home.md)
-* [Server] (server.md)
+* [Documentation](documentation/DocumentationFAQ.md)
+
+## Specific Resources
+
+* [Server](documentation/development/Server/ServerFAQ.md)
