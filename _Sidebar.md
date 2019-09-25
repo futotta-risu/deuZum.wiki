@@ -1,8 +1,11 @@
-# Main Places
+# Inicio
 
-* [Home](home.md)
-* [Documentation](documentation/DocumentationFAQ.md)
+* [Home](home)
+* [Documentation](documentation/DocumentationFAQ)
 
-## Specific Resources
 
-* [Server](documentation/development/Server/ServerFAQ.md)
+
+## Desarrollo
+
+* [Server](documentation/development/Server/ServerFAQ)
+* [IA](documentation\development\IA\IAFAQ)
