@@ -5,7 +5,7 @@ En esta carpeta se encontraran todo el material con el que se prepara al equipo.
 
 ## Documentación sobre el Proyecto
 
-1. [Server](development/Server/ServerFAQ)
+1. [Server](ServerFAQ)
 
 
 ## Material de Preparación

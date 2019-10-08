@@ -7,5 +7,5 @@
 
 ## Desarrollo
 
-* [Server](https://github.com/futotta-risu/deuZum/wiki/ServerFAQ)
-* [IA](https://github.com/futotta-risu/deuZum/wiki/IAFAQ)
+* [Server](ServerFAQ)
+* [IA](IAFAQ)

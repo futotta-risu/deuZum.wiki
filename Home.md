@@ -21,7 +21,7 @@ git push
 
 **Q**: ¿Cómo debo hacer cambios en la Wiki?
 
-**A**: La principal forma de cambio se encuentra en el archivo [documentacion](https://github.com/futotta-risu/deuZum/wiki/wikiUsage). Si algo que quieras cambiar no se encuentra en el archivo preguntar por el grupo.
+**A**: La principal forma de cambio se encuentra en el archivo [documentacion](wikiUsage). Si algo que quieras cambiar no se encuentra en el archivo preguntar por el grupo.
 
 
 ------
