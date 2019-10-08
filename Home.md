@@ -14,14 +14,14 @@ Una vez clonado ya podemos modificar los archivos con nuestro editor favorito. U
 Una vez hayamos terminado de editar la wiki, simplemente tendríamos que pushear y hacer commit.
 
 ´´
-git push
 git commit
+git push
 ´´
 ------
 
 **Q**: ¿Cómo debo hacer cambios en la Wiki?
 
-**A**: La principal forma de cambio se encuentra en el archivo [documentacion](groupInformation/wikiUsage). Si algo que quieras cambiar no se encuentra en el archivo preguntar por el grupo.
+**A**: La principal forma de cambio se encuentra en el archivo [documentacion](https://github.com/futotta-risu/deuZum/wiki/wikiUsage). Si algo que quieras cambiar no se encuentra en el archivo preguntar por el grupo.
 
 
 ------

@@ -1,11 +1,11 @@
 # Inicio
 
 * [Home](home)
-* [Documentation](documentation/DocumentationFAQ)
+* [Documentation](DocumentationFAQ)
 
 
 
 ## Desarrollo
 
-* [Server](documentation/development/Server/ServerFAQ)
-* [IA](documentation\development\IA\IAFAQ)
+* [Server](https://github.com/futotta-risu/deuZum/wiki/ServerFAQ)
+* [IA](https://github.com/futotta-risu/deuZum/wiki/IAFAQ)
