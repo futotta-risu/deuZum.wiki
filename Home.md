@@ -5,7 +5,8 @@ Esta es la wiki del proyecto deuZum. En esta pagina se encontrará toda la docum
 
 1. [Instalación](#Instalación)
 2. [Forma de Uso](#forma-de-uso)
-3. [FAQ](#faq)
+3. [Documentacion](#documentacion)
+4. [FAQ](#faq)
 
 
 
@@ -17,6 +18,18 @@ Esta es la wiki del proyecto deuZum. En esta pagina se encontrará toda la docum
 
 ## Forma de USo
 
+
+## Documentación
+
+La documentación de este proyecto incluye los nombres, parametros y descripción de las funciones que hay dentro del código del servidor. 
+
+Documentación sobre el código: [URL](Documentation)
+
+
+
+Documentación para el grupo: 
+
+1. Uso de la Wikipedia [URL](wikiUsage)
 
 
 ## FAQ

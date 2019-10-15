@@ -3,16 +3,30 @@
 En esta carpeta se encontraran todo el material con el que se prepara al equipo. Entre ello se encontraran libros, cursos, etc. Los libros apareceran mencionados como se haria en una bibliografia. Los cursos y videos se referenciaran junto a un enlace.
 
 
-## Documentación sobre el Proyecto
+## Indice
 
-1. [Server](ServerFAQ)
+1. Estructura del Servidor
+2. Material
 
+## Estructura del Proyecto
+
+| Nombre | Paquete | Descripción | Enlace |
+| ---- | ---- | ---- | ----- | 
+| Server | deustoZumServer | Contiene las funciones principales del servidor | [DOC](ServerDoc), [FAQ](ServerFAQ)|
+| Algorithms| deustoZumServer.Algorithms| Contiene los algoritmos genéricos | [DOC](AlgorithmsDoc), [FAQ](AlgorithmsFAQ)|
+| Math| deustoZumServer.Algorithms.Math | Contiene las funciones matemáticas | [DOC](MathDoc), [FAQ](MathFAQ)|
+| Database| deustoZumServer.Database| Contiene las funciones relacionadas con el SQL|[DOC](databaseDoc), [FAQ](databaseFAQ)|
+| Dialogs|deustoZumServer.Dialogs | Contiene las ventanas de dialogo|[DOC](), [FAQ]()|
+| IA | deustoZumServer.IA| Contiene las funciones de IA| [DOC](IADoc), [FAQ](IAFAQ)|
+| Bots | deustoZumServer.IA.Bots| Contiene los métodos de Bots | [DOC](botsDoc), [FAQ](botsFAQ)|
+| Security |deustoZumServer.Security | Contiene los algoritmos de Seguridad| [DOC](securityDoc), [FAQ](securityFAQ) |
 
 ## Material de Preparación
 
-### Libros y Ensayos
+### Libros, Ensayos y Posts
 
 1. **IA**
+    1. Algortimos de Clustering [URL](https://www.digitalvidya.com/blog/the-top-5-clustering-algorithms-data-scientists-should-know/)
 2. **Seguridad**
     1. Criptografia
         - Introduccion a la Criptografia [URL](https://profecd.webnode.es/_files/200000079-90fc291f71/Introduccion%20a%20la%20criptografia.pdf)
