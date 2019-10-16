@@ -1,10 +1,10 @@
 # Inicio
 
 * [Home](home)
-* [Instalación](#Instalación)
-* [Forma de Uso](#forma-de-uso)
+* [Instalación](home#Instalación)
+* [Forma de Uso](home#forma-de-uso)
 * [Documentation](DocumentationFAQ)
-* [FAQ](#faq)
+* [FAQ](home#faq)
 
 
 
