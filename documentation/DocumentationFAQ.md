@@ -5,8 +5,11 @@ En esta carpeta se encontraran todo el material con el que se prepara al equipo.
 
 ## Indice
 
-1. Estructura del Servidor
-2. Material
+1. [Estructura del Servidor](#estructura-del-proyecto)
+2. [Material](#material-de-preparación)
+    1. [Libros, Ensayos y Posts](#Libros-Ensayos-y-Posts)
+    2. [Videos](#videos)
+    3. [Cursos](#cursos)
 
 ## Estructura del Proyecto
 

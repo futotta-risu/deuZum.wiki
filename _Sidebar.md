@@ -1,11 +1,13 @@
 # Inicio
 
 * [Home](home)
+* [Instalación](#Instalación)
+* [Forma de Uso](#forma-de-uso)
 * [Documentation](DocumentationFAQ)
+* [FAQ](#faq)
 
 
 
 ## Desarrollo
 
-* [Server](ServerFAQ)
-* [IA](IAFAQ)
+* [Edición de la Wiki](wikiUsage)
